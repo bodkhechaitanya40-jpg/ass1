@@ -7,7 +7,7 @@
 ##tool used
 -github
 -markdown
-##branching stratergy
--main:stable code
--feacher branches:individual features
+##branching strategy
+-main: stable code
+-feature branches: individual features
 
