@@ -9,5 +9,5 @@
 -markdown
 ##branching strategy
 -main: stable code
--feature branches: individual features
+-feature branches: individual feature
 
